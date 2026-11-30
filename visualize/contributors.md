@@ -15,7 +15,7 @@ menus:
 
 ## LLNL GitHub Visualizations: Contributors
 
-Over 400 LLNL employees contribute to our repositories, but we also benefit from the work of external contributors. The majority of our repos have been enhanced by the work of the open source community.
+Nearly 600 LLNL employees contribute to our repositories, and we also benefit from the work of external contributors. The majority of our repos have been enhanced by the work of the open source community.
 <!-- Preset vis display areas -->
 
 <div class="row">
