@@ -30906,6 +30906,19 @@
                             "nodes": [
                                 {
                                     "packageManager": "ACTIONS",
+                                    "packageName": "actions/github-script",
+                                    "repository": {
+                                        "nameWithOwner": "actions/github-script"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
                                     "packageName": "actions/checkout",
                                     "repository": {
                                         "nameWithOwner": "actions/checkout"
@@ -37630,7 +37643,7 @@
                                     "packageManager": "PIP",
                                     "packageName": "install",
                                     "repository": {
-                                        "nameWithOwner": "eugenekolo/pip-install"
+                                        "nameWithOwner": "laffra/Ikke"
                                     }
                                 },
                                 {
@@ -45441,6 +45454,19 @@
                                     "packageName": "actions/upload-pages-artifact",
                                     "repository": {
                                         "nameWithOwner": "actions/upload-pages-artifact"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
                                     }
                                 }
                             ]
@@ -56351,6 +56377,20 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "contourpy",
+                                    "repository": {
+                                        "nameWithOwner": "contourpy/contourpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "contourpy",
+                                    "repository": {
+                                        "nameWithOwner": "contourpy/contourpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "coverage",
                                     "repository": {
                                         "nameWithOwner": "coveragepy/coveragepy"
@@ -56435,6 +56475,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "fonttools",
+                                    "repository": {
+                                        "nameWithOwner": "fonttools/fonttools"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "fsspec",
                                     "repository": {
                                         "nameWithOwner": "fsspec/filesystem_spec"
@@ -56450,6 +56497,16 @@
                                 {
                                     "packageManager": "PIP",
                                     "packageName": "httpcore2",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "httpcore2",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "httpx2",
                                     "repository": null
                                 },
                                 {
@@ -56474,6 +56531,13 @@
                                     "packageName": "idna",
                                     "repository": {
                                         "nameWithOwner": "kjd/idna"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "imagesize",
+                                    "repository": {
+                                        "nameWithOwner": "shibukawa/imagesize_py"
                                     }
                                 },
                                 {
@@ -56560,6 +56624,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "matplotlib",
+                                    "repository": {
+                                        "nameWithOwner": "matplotlib/matplotlib"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "mccabe",
                                     "repository": {
                                         "nameWithOwner": "PyCQA/mccabe"
@@ -56614,6 +56685,20 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "networkx",
+                                    "repository": {
+                                        "nameWithOwner": "networkx/networkx"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "networkx",
+                                    "repository": {
+                                        "nameWithOwner": "networkx/networkx"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "nodeenv",
                                     "repository": {
                                         "nameWithOwner": "ekalinin/nodeenv"
@@ -56624,6 +56709,13 @@
                                     "packageName": "numba",
                                     "repository": {
                                         "nameWithOwner": "numba/numba"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
                                     }
                                 },
                                 {
@@ -56855,76 +56947,6 @@
                                     "packageName": "pathspec",
                                     "repository": {
                                         "nameWithOwner": "cpburnz/python-pathspec"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pillow",
-                                    "repository": {
-                                        "nameWithOwner": "python-pillow/Pillow"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "platformdirs",
-                                    "repository": {
-                                        "nameWithOwner": "tox-dev/platformdirs"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pluggy",
-                                    "repository": {
-                                        "nameWithOwner": "pytest-dev/pluggy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pre-commit",
-                                    "repository": {
-                                        "nameWithOwner": "pre-commit/pre-commit"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "py4j",
-                                    "repository": {
-                                        "nameWithOwner": "py4j/py4j"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pycparser",
-                                    "repository": {
-                                        "nameWithOwner": "eliben/pycparser"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pydantic",
-                                    "repository": {
-                                        "nameWithOwner": "pydantic/pydantic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pydantic-core",
-                                    "repository": {
-                                        "nameWithOwner": "pydantic/pydantic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pydocstyle",
-                                    "repository": {
-                                        "nameWithOwner": "PyCQA/pydocstyle"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pygments",
-                                    "repository": {
-                                        "nameWithOwner": "pygments/pygments"
                                     }
                                 }
                             ]
@@ -77308,16 +77330,16 @@
                             "nodes": [
                                 {
                                     "packageManager": "ACTIONS",
-                                    "packageName": "actions/cache",
+                                    "packageName": "actions/checkout",
                                     "repository": {
-                                        "nameWithOwner": "actions/cache"
+                                        "nameWithOwner": "actions/checkout"
                                     }
                                 },
                                 {
                                     "packageManager": "ACTIONS",
-                                    "packageName": "actions/checkout",
+                                    "packageName": "actions/download-artifact",
                                     "repository": {
-                                        "nameWithOwner": "actions/checkout"
+                                        "nameWithOwner": "actions/download-artifact"
                                     }
                                 },
                                 {
@@ -77342,16 +77364,16 @@
                             "nodes": [
                                 {
                                     "packageManager": "ACTIONS",
-                                    "packageName": "actions/checkout",
+                                    "packageName": "actions/cache",
                                     "repository": {
-                                        "nameWithOwner": "actions/checkout"
+                                        "nameWithOwner": "actions/cache"
                                     }
                                 },
                                 {
                                     "packageManager": "ACTIONS",
-                                    "packageName": "actions/download-artifact",
+                                    "packageName": "actions/checkout",
                                     "repository": {
-                                        "nameWithOwner": "actions/download-artifact"
+                                        "nameWithOwner": "actions/checkout"
                                     }
                                 },
                                 {
@@ -81319,758 +81341,6 @@
             },
             "languages": {
                 "nodes": []
-            }
-        },
-        "spack/pypi-to-spack-package": {
-            "dependencyGraphManifests": {
-                "nodes": [
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "google-cloud-bigquery",
-                                    "repository": {
-                                        "nameWithOwner": "googleapis/python-bigquery"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "google-cloud-storage",
-                                    "repository": {
-                                        "nameWithOwner": "googleapis/google-cloud-python"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "packaging",
-                                    "repository": {
-                                        "nameWithOwner": "pypa/packaging"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "packaging",
-                                    "repository": {
-                                        "nameWithOwner": "pypa/packaging"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "3to2",
-                                    "repository": {
-                                        "nameWithOwner": "hajs/lib3to2_fork"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "4suite-xml",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "a2wsgi",
-                                    "repository": {
-                                        "nameWithOwner": "abersheeran/a2wsgi"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "a2wsgi",
-                                    "repository": {
-                                        "nameWithOwner": "abersheeran/a2wsgi"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "abcpy",
-                                    "repository": {
-                                        "nameWithOwner": "eth-cscs/abcpy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "abipy",
-                                    "repository": {
-                                        "nameWithOwner": "abinit/abipy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "abipy",
-                                    "repository": {
-                                        "nameWithOwner": "abinit/abipy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "about-time",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/about-time"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "about-time",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/about-time"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "about-time",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/about-time"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "absl-py",
-                                    "repository": {
-                                        "nameWithOwner": "abseil/abseil-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accelerate",
-                                    "repository": {
-                                        "nameWithOwner": "huggingface/accelerate"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accelerate",
-                                    "repository": {
-                                        "nameWithOwner": "huggingface/accelerate"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accelerate",
-                                    "repository": {
-                                        "nameWithOwner": "huggingface/accelerate"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accelerate",
-                                    "repository": {
-                                        "nameWithOwner": "huggingface/accelerate"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accessible-pygments",
-                                    "repository": {
-                                        "nameWithOwner": "Quansight-Labs/accessible-pygments"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "accimage",
-                                    "repository": {
-                                        "nameWithOwner": "pytorch/accimage"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "acme-tiny",
-                                    "repository": {
-                                        "nameWithOwner": "diafygi/acme-tiny"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "acres",
-                                    "repository": {
-                                        "nameWithOwner": "nipreps/acres"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adal",
-                                    "repository": {
-                                        "nameWithOwner": "AzureAD/azure-activedirectory-library-for-python"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adb-enhanced",
-                                    "repository": {
-                                        "nameWithOwner": "ashishb/adb-enhanced"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adb-enhanced",
-                                    "repository": {
-                                        "nameWithOwner": "ashishb/adb-enhanced"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adb-enhanced",
-                                    "repository": {
-                                        "nameWithOwner": "ashishb/adb-enhanced"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adb-enhanced",
-                                    "repository": {
-                                        "nameWithOwner": "ashishb/adb-enhanced"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "addict",
-                                    "repository": {
-                                        "nameWithOwner": "mewwts/addict"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios",
-                                    "repository": {
-                                        "nameWithOwner": "YugeTen/adios"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "adios4dolfinx",
-                                    "repository": {
-                                        "nameWithOwner": "jorgensd/adios4dolfinx"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "advancedhtmlparser",
-                                    "repository": {
-                                        "nameWithOwner": "kata198/AdvancedHTMLParser"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "advancedhtmlparser",
-                                    "repository": {
-                                        "nameWithOwner": "kata198/AdvancedHTMLParser"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "advancedhtmlparser",
-                                    "repository": {
-                                        "nameWithOwner": "kata198/AdvancedHTMLParser"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aenum",
-                                    "repository": {
-                                        "nameWithOwner": "ethanfurman/aenum"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aenum",
-                                    "repository": {
-                                        "nameWithOwner": "ethanfurman/aenum"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "affine",
-                                    "repository": {
-                                        "nameWithOwner": "rasterio/affine"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "affine",
-                                    "repository": {
-                                        "nameWithOwner": "rasterio/affine"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "affine",
-                                    "repository": {
-                                        "nameWithOwner": "rasterio/affine"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "agate",
-                                    "repository": {
-                                        "nameWithOwner": "wireservice/agate"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "agate-dbf",
-                                    "repository": {
-                                        "nameWithOwner": "wireservice/agate-dbf"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "agate-dbf",
-                                    "repository": {
-                                        "nameWithOwner": "wireservice/agate-dbf"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "agate-excel",
-                                    "repository": {
-                                        "nameWithOwner": "wireservice/agate-excel"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "agate-sql",
-                                    "repository": {
-                                        "nameWithOwner": "wireservice/agate-sql"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "ahpy",
-                                    "repository": {
-                                        "nameWithOwner": "PhilipGriffith/AHPy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiobotocore",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiobotocore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiobotocore",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiobotocore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiobotocore",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiobotocore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiobotocore",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiobotocore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiocontextvars",
-                                    "repository": {
-                                        "nameWithOwner": "fantix/aiocontextvars"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiodns",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiodns"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiodns",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiodns"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiodns",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiodns"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiofiles",
-                                    "repository": {
-                                        "nameWithOwner": "Tinche/aiofiles"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiofiles",
-                                    "repository": {
-                                        "nameWithOwner": "Tinche/aiofiles"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohappyeyeballs",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohappyeyeballs"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiohttp-cors",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiohttp-cors"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aioitertools",
-                                    "repository": {
-                                        "nameWithOwner": "omnilib/aioitertools"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aioitertools",
-                                    "repository": {
-                                        "nameWithOwner": "omnilib/aioitertools"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiojobs",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiojobs"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aioredis",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs-abandoned/aioredis-py"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiosignal",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiosignal"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiosignal",
-                                    "repository": {
-                                        "nameWithOwner": "aio-libs/aiosignal"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "aiosqlite",
-                                    "repository": {
-                                        "nameWithOwner": "omnilib/aiosqlite"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alabaster",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/alabaster"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "albucore",
-                                    "repository": {
-                                        "nameWithOwner": "albumentations-team/albucore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alembic",
-                                    "repository": {
-                                        "nameWithOwner": "sqlalchemy/alembic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alembic",
-                                    "repository": {
-                                        "nameWithOwner": "sqlalchemy/alembic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alembic",
-                                    "repository": {
-                                        "nameWithOwner": "sqlalchemy/alembic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alive-progress",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/alive-progress"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alive-progress",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/alive-progress"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alive-progress",
-                                    "repository": {
-                                        "nameWithOwner": "rsalmei/alive-progress"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alpaca-eval",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alpaca-eval",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alpaca-farm",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "alphafold",
-                                    "repository": {
-                                        "nameWithOwner": "google-deepmind/alphafold"
-                                    }
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "languages": {
-                "nodes": [
-                    {
-                        "color": "#3572A5",
-                        "name": "Python"
-                    }
-                ]
             }
         },
         "spack/pytorch": {
