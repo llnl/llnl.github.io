@@ -19094,44 +19094,16 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "ipython",
+                                    "packageName": "jsonlogic-py",
                                     "repository": {
-                                        "nameWithOwner": "ipython/ipython"
+                                        "nameWithOwner": "MetallData/jsonlogic-py"
                                     }
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "llnl-clippy",
+                                    "packageName": "semver",
                                     "repository": {
-                                        "nameWithOwner": "llnl/clippy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "mypy",
-                                    "repository": {
-                                        "nameWithOwner": "python/mypy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pytest",
-                                    "repository": {
-                                        "nameWithOwner": "pytest-dev/pytest"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "pytest-cov",
-                                    "repository": {
-                                        "nameWithOwner": "pytest-dev/pytest-cov"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "ruff",
-                                    "repository": {
-                                        "nameWithOwner": "astral-sh/ruff"
+                                        "nameWithOwner": "python-semver/python-semver"
                                     }
                                 }
                             ]
@@ -19166,6 +19138,40 @@
                                     "packageName": "ruff",
                                     "repository": {
                                         "nameWithOwner": "astral-sh/ruff"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "jsonlogic-py",
+                                    "repository": {
+                                        "nameWithOwner": "MetallData/jsonlogic-py"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pytest",
+                                    "repository": {
+                                        "nameWithOwner": "pytest-dev/pytest"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pytest-cov",
+                                    "repository": {
+                                        "nameWithOwner": "pytest-dev/pytest-cov"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "semver",
+                                    "repository": {
+                                        "nameWithOwner": "python-semver/python-semver"
                                     }
                                 }
                             ]
@@ -45417,6 +45423,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "pyobjc-framework-cocoa",
+                                    "repository": {
+                                        "nameWithOwner": "ronaldoussoren/pyobjc"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "setuptools",
                                     "repository": {
                                         "nameWithOwner": "pypa/setuptools"
@@ -51449,37 +51462,9 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "archspec",
-                                    "repository": {
-                                        "nameWithOwner": "archspec/archspec"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "coverage",
-                                    "repository": {
-                                        "nameWithOwner": "coveragepy/coveragepy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "deepdiff",
                                     "repository": {
                                         "nameWithOwner": "qlustered/deepdiff"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "deprecation",
-                                    "repository": {
-                                        "nameWithOwner": "briancurtin/deprecation"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "distro",
-                                    "repository": {
-                                        "nameWithOwner": "python-distro/distro"
                                     }
                                 },
                                 {
@@ -51491,34 +51476,6 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "google-api-core",
-                                    "repository": {
-                                        "nameWithOwner": "googleapis/python-api-core"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "google-cloud-bigquery",
-                                    "repository": {
-                                        "nameWithOwner": "googleapis/python-bigquery"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "google-cloud-storage",
-                                    "repository": {
-                                        "nameWithOwner": "googleapis/google-cloud-python"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "jsonschema",
-                                    "repository": {
-                                        "nameWithOwner": "python-jsonschema/jsonschema"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "matplotlib",
                                     "repository": {
                                         "nameWithOwner": "matplotlib/matplotlib"
@@ -51526,9 +51483,9 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "pandas",
+                                    "packageName": "packaging",
                                     "repository": {
-                                        "nameWithOwner": "pandas-dev/pandas"
+                                        "nameWithOwner": "pypa/packaging"
                                     }
                                 },
                                 {
@@ -51540,13 +51497,6 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "protobuf",
-                                    "repository": {
-                                        "nameWithOwner": "protocolbuffers/protobuf"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "pytest",
                                     "repository": {
                                         "nameWithOwner": "pytest-dev/pytest"
@@ -51554,37 +51504,9 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "pytest-cov",
-                                    "repository": {
-                                        "nameWithOwner": "pytest-dev/pytest-cov"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "pyyaml",
                                     "repository": {
                                         "nameWithOwner": "yaml/pyyaml"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "scipy",
-                                    "repository": {
-                                        "nameWithOwner": "scipy/scipy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "setuptools",
-                                    "repository": {
-                                        "nameWithOwner": "pypa/setuptools"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "tqdm",
-                                    "repository": {
-                                        "nameWithOwner": "tqdm/tqdm"
                                     }
                                 },
                                 {
@@ -51723,13 +51645,6 @@
                     {
                         "dependencies": {
                             "nodes": [
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "sphinx",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/sphinx"
-                                    }
-                                },
                                 {
                                     "packageManager": "PIP",
                                     "packageName": "sphinx",
