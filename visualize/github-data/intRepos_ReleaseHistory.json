@@ -3937,6 +3937,12 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "v7.4.0",
+                        "publishedAt": "2026-12-07T13:21:43Z",
+                        "tagName": "7.4.0",
+                        "url": "https://github.com/ESGF/esgf-vocab/releases/tag/7.4.0"
+                    },
+                    {
                         "name": "v7.3.0",
                         "publishedAt": "2026-11-17T10:04:58Z",
                         "tagName": "7.3.0",
@@ -26540,6 +26546,12 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "v2026-12-07",
+                        "publishedAt": "2026-12-07T19:43:11Z",
+                        "tagName": "v2026-12-07",
+                        "url": "https://github.com/spack/gitlab-runners/releases/tag/v2026-12-07"
+                    },
+                    {
                         "name": "v2026-11-09",
                         "publishedAt": "2026-11-09T19:19:16Z",
                         "tagName": "v2026-11-09",
@@ -27701,6 +27713,18 @@
         "spack/stars-over-time": {
             "releases": {
                 "nodes": []
+            }
+        },
+        "spack/tart-builds": {
+            "releases": {
+                "nodes": [
+                    {
+                        "name": "gitlab-tart-executor 1.29.0-kw.1",
+                        "publishedAt": "2026-12-03T17:39:18Z",
+                        "tagName": "gitlab-tart-executor-1.29.0-kw.1",
+                        "url": "https://github.com/spack/tart-builds/releases/tag/gitlab-tart-executor-1.29.0-kw.1"
+                    }
+                ]
             }
         },
         "spack/untar": {
