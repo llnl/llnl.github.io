@@ -3435,7 +3435,8 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/29668527?u=de9a3e96d74fa727f6b0264ba17b0e5de519a479&v=4",
             "contributedLabRepositories": {
                 "nodes": [
-                    "llnl/Caliper"
+                    "llnl/Caliper",
+                    "llnl/OGhidra"
                 ]
             },
             "login": "Dukotah",
@@ -10020,7 +10021,7 @@
             "name": "Rick Bud\u00e9"
         },
         "Ris-Bali": {
-            "avatarUrl": "https://avatars.githubusercontent.com/u/81592570?u=27a4fec8cef77749ffa5595981ea1825a6dad360&v=4",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/81592570?u=2a65bc96d80203b850de2e131bec979dbe253c61&v=4",
             "contributedLabRepositories": {
                 "nodes": [
                     "llnl/HPAC"
@@ -59155,6 +59156,7 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/7860886?u=884e5bcf9c5abd8a9b2cbe9f3c3aa5b2db238c5f&v=4",
             "contributedLabRepositories": {
                 "nodes": [
+                    "CEED/libCEED",
                     "llnl/blt",
                     "mfem/mfem"
                 ]
@@ -62666,16 +62668,6 @@
             "login": "phannebohm",
             "name": null
         },
-        "phdum-a": {
-            "avatarUrl": "https://avatars.githubusercontent.com/u/179038219?v=4",
-            "contributedLabRepositories": {
-                "nodes": [
-                    "mfem/mfem"
-                ]
-            },
-            "login": "phdum-a",
-            "name": "Philipp Dumitrescu"
-        },
         "phil-blain": {
             "avatarUrl": "https://avatars.githubusercontent.com/u/44212482?u=0d50de2fbc432fe7ca4e2f3e2e8a711dc8278af9&v=4",
             "contributedLabRepositories": {
@@ -65386,17 +65378,86 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/2828630?u=13783ab47cb25aa777f7d7e3ff87c74b23887dbf&v=4",
             "contributedLabRepositories": {
                 "nodes": [
+                    "spack/all-pythons",
+                    "spack/api-docs",
+                    "spack/canonical-unparse",
+                    "spack/ci-pricer",
+                    "spack/compiler-wrapper",
+                    "spack/concretizer-paper-sc22",
+                    "spack/conflib",
+                    "spack/contrib",
+                    "spack/cp2k",
+                    "spack/gh-spack-pr",
+                    "spack/github-actions-buildcache",
+                    "spack/gitlab-runners",
+                    "spack/gnuconfig",
                     "spack/governance",
+                    "spack/integration-testing",
+                    "spack/label-schema",
+                    "spack/legacy-cache.spack.io",
+                    "spack/legacy-spack.io",
+                    "spack/localized-docs",
+                    "spack/manylinux",
+                    "spack/manylinux1-static-libs",
+                    "spack/merge-queue-test",
+                    "spack/migrate-package-prs",
+                    "spack/msvc-wrapper",
+                    "spack/old-spack-tutorial-container",
+                    "spack/packages.spack.io",
                     "spack/patches",
                     "spack/permissions-test-repo",
+                    "spack/pypi-to-spack-package",
+                    "spack/pytorch",
+                    "spack/repolib",
+                    "spack/review-helpers",
+                    "spack/rocm-spack",
                     "spack/sbang",
+                    "spack/schemas",
                     "spack/seps",
+                    "spack/setup-spack",
+                    "spack/slackin-extended",
                     "spack/spack",
+                    "spack/spack-asp-prototypes",
+                    "spack/spack-benchmark",
+                    "spack/spack-bibliography",
+                    "spack/spack-bootstrap-installer",
+                    "spack/spack-bootstrap-mirrors",
+                    "spack/spack-cache",
+                    "spack/spack-ci-containers",
+                    "spack/spack-clingo-pgo",
                     "spack/spack-configs",
+                    "spack/spack-contributions",
                     "spack/spack-cscs2019",
+                    "spack/spack-cscs2024",
+                    "spack/spack-dashboard",
+                    "spack/spack-distroless",
+                    "spack/spack-gantry",
+                    "spack/spack-github-action",
+                    "spack/spack-infrastructure",
+                    "spack/spack-it",
+                    "spack/spack-monitor",
                     "spack/spack-packages",
+                    "spack/spack-prereq",
+                    "spack/spack-repo-template",
+                    "spack/spack-sbom",
+                    "spack/spack-sc15-paper",
+                    "spack/spack-scripting",
+                    "spack/spack-search",
+                    "spack/spack-snap",
+                    "spack/spack-stack",
+                    "spack/spack-stack-catalog",
                     "spack/spack-tutorial",
-                    "spack/spack.io"
+                    "spack/spack-tutorial-ami",
+                    "spack/spack-user-survey",
+                    "spack/spack.github.io",
+                    "spack/spack.io",
+                    "spack/spack_spack",
+                    "spack/spackbot",
+                    "spack/spackpedia",
+                    "spack/stars-over-time",
+                    "spack/tart-builds",
+                    "spack/untar",
+                    "spack/windows-bootstrap-resources"
                 ]
             },
             "login": "rbberger",
@@ -73459,7 +73520,7 @@
             "name": "Caitlin Sadowski"
         },
         "superty": {
-            "avatarUrl": "https://avatars.githubusercontent.com/u/8517266?u=1ab78b9681631e2a7329b26725e0a0f213eee02d&v=4",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/8517266?v=4",
             "contributedLabRepositories": {
                 "nodes": [
                     "llnl/HPAC"
@@ -77356,14 +77417,14 @@
             "name": "Travis Swicegood"
         },
         "tsymalla": {
-            "avatarUrl": "https://avatars.githubusercontent.com/u/5754458?u=c1efa61e3a5fc9d10c056562900711e739d0dff0&v=4",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/5754458?u=139faa637f8b5490fa9ee5fe79995d337f6a2118&v=4",
             "contributedLabRepositories": {
                 "nodes": [
                     "llnl/HPAC"
                 ]
             },
             "login": "tsymalla",
-            "name": "Thomas Symalla"
+            "name": "Thomas"
         },
         "tsymalla-AMD": {
             "avatarUrl": "https://avatars.githubusercontent.com/u/108407969?v=4",
@@ -79498,6 +79559,16 @@
             },
             "login": "vsapsai",
             "name": "Volodymyr Sapsai"
+        },
+        "vssinghh": {
+            "avatarUrl": "https://avatars.githubusercontent.com/u/11586143?u=a967602bfb2df51aa3ec6399437e4a9986725cde&v=4",
+            "contributedLabRepositories": {
+                "nodes": [
+                    "llnl/OGhidra"
+                ]
+            },
+            "login": "vssinghh",
+            "name": "vssinghh"
         },
         "vstinner": {
             "avatarUrl": "https://avatars.githubusercontent.com/u/194129?u=cf52678f5f02f96d9c5bc1b5079d4e6c2e441af4&v=4",
