@@ -42996,23 +42996,9 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "optuna",
-                                    "repository": {
-                                        "nameWithOwner": "optuna/optuna"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "pyyaml",
                                     "repository": {
                                         "nameWithOwner": "yaml/pyyaml"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "scipy",
-                                    "repository": {
-                                        "nameWithOwner": "scipy/scipy"
                                     }
                                 }
                             ]
@@ -45645,6 +45631,14 @@
                         "name": "Roff"
                     }
                 ]
+            }
+        },
+        "llnl/SeisNeurOP": {
+            "dependencyGraphManifests": {
+                "nodes": []
+            },
+            "languages": {
+                "nodes": []
             }
         },
         "llnl/Silo": {
@@ -77162,6 +77156,13 @@
                                     "packageName": "tox",
                                     "repository": {
                                         "nameWithOwner": "tox-dev/tox"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "virtualenv",
+                                    "repository": {
+                                        "nameWithOwner": "pypa/virtualenv"
                                     }
                                 }
                             ]
