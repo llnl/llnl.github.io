@@ -3937,6 +3937,12 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "v7.4.1",
+                        "publishedAt": "2026-12-14T15:57:41Z",
+                        "tagName": "7.4.1",
+                        "url": "https://github.com/ESGF/esgf-vocab/releases/tag/7.4.1"
+                    },
+                    {
                         "name": "v7.4.0",
                         "publishedAt": "2026-12-07T13:21:43Z",
                         "tagName": "7.4.0",
@@ -12872,72 +12878,6 @@
                         "publishedAt": "2020-07-30T17:55:56Z",
                         "tagName": "v1.1",
                         "url": "https://github.com/llnl/H2OI95/releases/tag/v1.1"
-                    }
-                ]
-            }
-        },
-        "llnl/H5Z-ZFP": {
-            "releases": {
-                "nodes": [
-                    {
-                        "name": "1.1.1",
-                        "publishedAt": "2023-08-31T23:46:50Z",
-                        "tagName": "v1.1.1",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v1.1.1"
-                    },
-                    {
-                        "name": "1.1.0",
-                        "publishedAt": "2022-08-18T19:12:45Z",
-                        "tagName": "v1.1.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v1.1.0"
-                    },
-                    {
-                        "name": "Version 1.0.1",
-                        "publishedAt": "2019-06-29T18:11:51Z",
-                        "tagName": "v1.0.1",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v1.0.1"
-                    },
-                    {
-                        "name": "Version 1.0.0",
-                        "publishedAt": "2019-06-28T08:29:37Z",
-                        "tagName": "v1.0.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v1.0.0"
-                    },
-                    {
-                        "name": "Bug fixes for >3D Datasets",
-                        "publishedAt": "2018-04-06T16:40:24Z",
-                        "tagName": "v0.9.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.9.0"
-                    },
-                    {
-                        "name": "Version 0.8.0",
-                        "publishedAt": "2018-02-17T10:39:03Z",
-                        "tagName": "v0.8.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.8.0"
-                    },
-                    {
-                        "name": "Fix minor build issues and zfp lib compatability issues",
-                        "publishedAt": "2017-06-09T14:24:24Z",
-                        "tagName": "v0.7.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.7.0"
-                    },
-                    {
-                        "name": "Adding Fortran Interface and Tests",
-                        "publishedAt": "2016-12-06T03:29:06Z",
-                        "tagName": "v0.6.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.6.0"
-                    },
-                    {
-                        "name": "Bug fixes for stream flush and array dimension mixup",
-                        "publishedAt": "2016-11-03T14:58:54Z",
-                        "tagName": "v0.4.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.4.0"
-                    },
-                    {
-                        "name": "Initial Release",
-                        "publishedAt": "2016-10-28T14:54:17Z",
-                        "tagName": "v0.3.0",
-                        "url": "https://github.com/llnl/H5Z-ZFP/releases/tag/v0.3.0"
                     }
                 ]
             }
@@ -23555,7 +23495,7 @@
                 "nodes": [
                     {
                         "name": "v2026.12.0",
-                        "publishedAt": "2026-12-11T23:29:33Z",
+                        "publishedAt": "2026-12-14T23:52:14Z",
                         "tagName": "v2026.12.0",
                         "url": "https://github.com/llnl/spheral/releases/tag/v2026.12.0"
                     },
