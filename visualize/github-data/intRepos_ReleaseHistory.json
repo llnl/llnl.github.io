@@ -2840,6 +2840,12 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "v5.5.6",
+                        "publishedAt": "2026-12-17T21:37:47Z",
+                        "tagName": "v5.5.6",
+                        "url": "https://github.com/ESGF/esg-publisher/releases/tag/v5.5.6"
+                    },
+                    {
                         "name": "v5.5.4",
                         "publishedAt": "2026-11-02T17:42:43Z",
                         "tagName": "v5.5.4",
@@ -4532,6 +4538,54 @@
                         "publishedAt": "2017-04-11T22:48:05Z",
                         "tagName": "v3.3",
                         "url": "https://github.com/GLVis/glvis/releases/tag/v3.3"
+                    }
+                ]
+            }
+        },
+        "GLVis/glvis-js": {
+            "releases": {
+                "nodes": [
+                    {
+                        "name": "v0.5.2",
+                        "publishedAt": "2026-10-27T20:41:27Z",
+                        "tagName": "v0.5.2",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.5.2"
+                    },
+                    {
+                        "name": "v0.5",
+                        "publishedAt": "2026-02-10T21:58:45Z",
+                        "tagName": "v0.5",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.5"
+                    },
+                    {
+                        "name": "v0.3",
+                        "publishedAt": "2024-10-01T02:43:44Z",
+                        "tagName": "v0.3",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.3"
+                    },
+                    {
+                        "name": "v0.2.2",
+                        "publishedAt": "2021-09-13T20:54:37Z",
+                        "tagName": "v0.2.2",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.2.2"
+                    },
+                    {
+                        "name": "v0.2.1",
+                        "publishedAt": "2021-09-03T23:31:17Z",
+                        "tagName": "v0.2.1",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.2.1"
+                    },
+                    {
+                        "name": "",
+                        "publishedAt": "2021-08-31T22:23:14Z",
+                        "tagName": "v0.2.0",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.2.0"
+                    },
+                    {
+                        "name": "v0.1.0",
+                        "publishedAt": "2021-01-11T23:22:40Z",
+                        "tagName": "v0.1.0",
+                        "url": "https://github.com/GLVis/glvis-js/releases/tag/v0.1.0"
                     }
                 ]
             }
@@ -15404,7 +15458,14 @@
         },
         "llnl/Scabbard": {
             "releases": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "name": "Scabbard-v1.0.0",
+                        "publishedAt": "2026-12-18T00:37:08Z",
+                        "tagName": "Scabbard-v1.0",
+                        "url": "https://github.com/llnl/Scabbard/releases/tag/Scabbard-v1.0"
+                    }
+                ]
             }
         },
         "llnl/ScrubJay": {
@@ -17010,7 +17071,14 @@
         },
         "llnl/bu-nm-rom": {
             "releases": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "name": "DD-FEM for 1D Diffusion Tutorial",
+                        "publishedAt": "2026-12-17T21:49:40Z",
+                        "tagName": "ddrom-diffusion-tutorial",
+                        "url": "https://github.com/llnl/bu-nm-rom/releases/tag/ddrom-diffusion-tutorial"
+                    }
+                ]
             }
         },
         "llnl/burstfs": {
@@ -18159,6 +18227,12 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "dmx-learn 1.2.1",
+                        "publishedAt": "2026-12-18T00:03:19Z",
+                        "tagName": "v1.2.1",
+                        "url": "https://github.com/llnl/dmx-learn/releases/tag/v1.2.1"
+                    },
+                    {
                         "name": "dmx-learn 1.2.0",
                         "publishedAt": "2026-12-15T20:13:54Z",
                         "tagName": "v1.2.0",
@@ -19254,6 +19328,12 @@
         "llnl/ldms": {
             "releases": {
                 "nodes": [
+                    {
+                        "name": "v4.5.4_5toss",
+                        "publishedAt": "2026-12-17T21:21:03Z",
+                        "tagName": "v4.5.4_5toss",
+                        "url": "https://github.com/llnl/ldms/releases/tag/v4.5.4_5toss"
+                    },
                     {
                         "name": "v4.5.4_4toss",
                         "publishedAt": "2026-12-09T21:20:19Z",
@@ -22980,6 +23060,11 @@
             }
         },
         "llnl/saamge": {
+            "releases": {
+                "nodes": []
+            }
+        },
+        "llnl/saltatlas": {
             "releases": {
                 "nodes": []
             }
@@ -26846,6 +26931,24 @@
         "spack/setup-spack": {
             "releases": {
                 "nodes": [
+                    {
+                        "name": "v4.0.0",
+                        "publishedAt": "2026-12-18T14:55:18Z",
+                        "tagName": "v4.0.0",
+                        "url": "https://github.com/spack/setup-spack/releases/tag/v4.0.0"
+                    },
+                    {
+                        "name": "v3.1.1",
+                        "publishedAt": "2026-12-18T14:55:13Z",
+                        "tagName": "v3.1.1",
+                        "url": "https://github.com/spack/setup-spack/releases/tag/v3.1.1"
+                    },
+                    {
+                        "name": "v3.1.0",
+                        "publishedAt": "2026-12-18T14:45:24Z",
+                        "tagName": "v3.1.0",
+                        "url": "https://github.com/spack/setup-spack/releases/tag/v3.1.0"
+                    },
                     {
                         "name": "v3.0.0",
                         "publishedAt": "2026-02-08T11:15:29Z",
