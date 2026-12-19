@@ -31925,6 +31925,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "pytest-run-parallel",
+                                    "repository": {
+                                        "nameWithOwner": "Quansight-Labs/pytest-run-parallel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "pytest-xdist",
                                     "repository": {
                                         "nameWithOwner": "pytest-dev/pytest-xdist"
@@ -42836,6 +42843,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "optuna",
                                     "repository": {
                                         "nameWithOwner": "optuna/optuna"
@@ -42873,6 +42887,13 @@
                     {
                         "dependencies": {
                             "nodes": [
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
+                                    }
+                                },
                                 {
                                     "packageManager": "PIP",
                                     "packageName": "pyyaml",
@@ -45392,6 +45413,13 @@
                                     "packageName": "docker/setup-buildx-action",
                                     "repository": {
                                         "nameWithOwner": "docker/setup-buildx-action"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "docker/setup-docker-action",
+                                    "repository": {
+                                        "nameWithOwner": "docker/setup-docker-action"
                                     }
                                 }
                             ]

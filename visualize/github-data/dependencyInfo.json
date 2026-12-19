@@ -2432,6 +2432,22 @@
                 "login": "Quansight-Labs"
             }
         },
+        "Quansight-Labs/pytest-run-parallel": {
+            "languages": {
+                "nodes": [
+                    {
+                        "color": "#3572A5",
+                        "name": "Python"
+                    }
+                ]
+            },
+            "name": "pytest-run-parallel",
+            "nameWithOwner": "Quansight-Labs/pytest-run-parallel",
+            "owner": {
+                "isVerified": false,
+                "login": "Quansight-Labs"
+            }
+        },
         "Raynos/duplexer": {
             "languages": {
                 "nodes": [
@@ -7594,7 +7610,12 @@
         },
         "cpp-linter/cpp-linter-action": {
             "languages": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "color": "#012456",
+                        "name": "PowerShell"
+                    }
+                ]
             },
             "name": "cpp-linter-action",
             "nameWithOwner": "cpp-linter/cpp-linter-action",
@@ -8694,6 +8715,22 @@
             },
             "name": "setup-buildx-action",
             "nameWithOwner": "docker/setup-buildx-action",
+            "owner": {
+                "isVerified": true,
+                "login": "docker"
+            }
+        },
+        "docker/setup-docker-action": {
+            "languages": {
+                "nodes": [
+                    {
+                        "color": "#3178c6",
+                        "name": "TypeScript"
+                    }
+                ]
+            },
+            "name": "setup-docker-action",
+            "nameWithOwner": "docker/setup-docker-action",
             "owner": {
                 "isVerified": true,
                 "login": "docker"
