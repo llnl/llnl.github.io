@@ -1717,6 +1717,18 @@
         "topics": null,
         "website": null
     },
+    "HDFGroup/H5Z-ZFP": {
+        "description": "A registered ZFP compression plugin for HDF5",
+        "name": "HDFGroup/H5Z-ZFP",
+        "topics": [
+            "compression",
+            "hdf5",
+            "plugin",
+            "zfp-library",
+            "lossy-compression"
+        ],
+        "website": null
+    },
     "LBANN/DGraph": {
         "description": "Optimized algorithms for distributed and dense graph neural networks.",
         "name": "LBANN/DGraph",
@@ -6970,7 +6982,7 @@
         "description": "PIAFS: Photochemically Induced Acousto-optics Fluid Simulations",
         "name": "llnl/piafs",
         "topics": null,
-        "website": ""
+        "website": "https://piafs.readthedocs.io/en/latest/"
     },
     "llnl/playwright": {
         "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
